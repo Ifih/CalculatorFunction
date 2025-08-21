@@ -3,9 +3,9 @@
 ## 📌 Overview
 
 The **Price Calculator** is a simple Python script that calculates the
-final price of an item after applying a discount.\
+final price of an item after applying a discount.
 - If the discount percentage is **20% or higher**, the discount is
-applied.\
+applied.
 - Otherwise, the original price is returned without any discount.
 
 This script is useful for quick calculations of discounted prices in
@@ -16,17 +16,17 @@ retail or e-commerce scenarios.
 ## ⚙️ Features
 
 -   Accepts user input for **original price** and **discount
-    percentage**.\
--   Automatically applies discount **only if it is 20% or higher**.\
--   Handles invalid inputs (non-numeric values).\
+    percentage**.
+-   Automatically applies discount **only if it is 20% or higher**.
+-   Handles invalid inputs (non-numeric values).
 -   Displays the final price clearly to the user.
 
 ------------------------------------------------------------------------
 
 ## 🚀 How to Use
 
-1.  Make sure you have **Python 3.x** installed.\
-2.  Download or clone this repository.\
+1.  Make sure you have **Python 3.x** installed.
+2.  Download or clone this repository.
 3.  Run the script in your terminal or command prompt:
 
 ``` bash
@@ -34,7 +34,7 @@ python PriceCalculator.py
 ```
 
 4.  Enter the required inputs when prompted:
-    -   Original price of the item\
+    -   Original price of the item
     -   Discount percentage
 
 ------------------------------------------------------------------------
